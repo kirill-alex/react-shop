@@ -1,0 +1,25 @@
+ul {
+  display: grid;
+  grid-template-rows: repeat(2, 400px);
+  grid-template-columns: repeat(2, 270px);
+  list-style: none;
+  gap: 20px;
+}
+
+.app {
+  display: flex;
+  flex-direction: column;
+  padding-right: 70px;
+  align-items: center;
+}
+
+.filterBlock {
+  margin-left: auto;
+  display: flex;
+  gap: 20px;
+}
+
+.buttonBlock {
+  display: flex;
+  justify-content: center;
+}
